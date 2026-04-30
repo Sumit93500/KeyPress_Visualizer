@@ -6,6 +6,12 @@ This project captures user key presses and displays detailed information such as
 
 ---
 
+🚀 Live Demo
+
+🌐 https://keypress-visualizer.onrender.com
+
+---
+
 ## 🚀 Features
 
 * ⌨️ Detects keypress events in real-time
